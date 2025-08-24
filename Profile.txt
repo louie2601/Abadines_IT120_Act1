@@ -1,0 +1,7 @@
+Firstname: Louie
+Middlename: Lasit
+Lastname: Abadines
+Gender: Male
+Age: 24
+birthday: February 26,2001
+Contact: 09705359156
