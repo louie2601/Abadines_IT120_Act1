@@ -4,3 +4,6 @@ High School: Alegria National High School
 Year Graduated: 2020
 Senior High School: Alegria Stand Alone Senior High School
 Year Graduated: 2023  
+College: Caraga State University-Cabadbaran Campus
+Program: Bachelor of Science in Information Technology
+Year Level: 3rd Year College
