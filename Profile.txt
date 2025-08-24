@@ -5,3 +5,9 @@ Gender: Male
 Age: 24
 birthday: February 26,2001
 Contact: 09705359156
+Birth of Place: Beniton Southern Leyte, Philippines
+Religion: Roman Catholic
+Father's name: Diolito Abadines
+Occupation: farmer
+Mother's name: Vennis Abadines
+Occupation: Housewife
